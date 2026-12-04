@@ -49,7 +49,7 @@ For an $n$-bit input, $n$ `MAJ` stages ripple carries forward up to a central `C
 
 Because every elementary gate in the adder (`X`, `CNOT`, `TOFFOLI`) is unitary and self-inverse, reversible subtraction can be realized in two ways:
 
-1. **Method 1 — Inverse Addition Circuit ($\operatorname{ADD}^{-1} = U^{-1}$)**:
+1. **Method 1 — Inverse Addition Circuit (${ADD}^{-1} = U^{-1}$)**:
    Reversing the gate order of the addition unitary $U = U_k \cdots U_1$ yields $U^{-1} = U_1 \cdots U_k$, subtracting subtrahend $A$ from minuend $B$ in place ($B \leftarrow B - A$).
 2. **Method 2 — Reusing the Adder via Two's Complement ($A - B = A + B'$, Implemented)**:
    Rather than building a separate reversed circuit, the forward adder is reused directly by inserting a single leading `cirq.Moment` of $n + 1$ Pauli-`X` gates that bitwise-inverts all qubits of $B$ and flips incoming carry $c_0$ from $0$ to $1$ ($B' = \overline{B} + 1$). This computes $(A - B) \bmod 2^n$ in register $B$ for both signed and unsigned representations (with $z$ usable as a comparison/carry flag) at the cost of only 1 extra time slice.
