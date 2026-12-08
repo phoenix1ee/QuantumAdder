@@ -1,6 +1,8 @@
 # QuantumComputation Project
 ## Implementation and Analysis of Carry-Efficient Quantum Ripple-Carry Addition and Subtraction with Cirq
 
+> *"Scalable arithmetic, minimum qubits — reversible n-bit quantum addition and subtraction with just a single carry ancilla."*
+
 - **Course**: Quantum Computation
 - **Project Category**: Quantum Programming (Cirq)
 - **Author**: SF LEE
