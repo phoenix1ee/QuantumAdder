@@ -37,9 +37,9 @@ $$
 - **UnMajority-and-Add (`UMA`) Gate** (2 `X` + 3 `CNOT` + 1 `TOFFOLI` parallelizable version):
   Uncomputes the carry state backward from MSB to LSB, restoring $a_i$ and $c_i$ while writing sum bit $s_i = a_i \oplus b_i \oplus c_i$ into $b_i$:
   
-  $
-  \operatorname{UMA} |c_i \oplus a_i\rangle |b_i \oplus a_i\rangle |c_{i+1}\rangle = |c_i\rangle |s_i\rangle |a_i\rangle
-  $
+$$
+\mathrm{UMA} \lvert c_i \oplus a_i\rangle \lvert b_i \oplus a_i\rangle \lvert c_{i+1}\rangle = \lvert c_i\rangle \lvert s_i\rangle \lvert a_i\rangle
+$$
   
   While Cuccaro et al. also define a 2-`CNOT` `UMA` gate, this project implements the **3-`CNOT` + 2-`X` version** (`X` → `CNOT` → `TOFFOLI` → `X` → `CNOT` → `CNOT`) to maximize gate parallelism across neighboring bit pairs.
 
