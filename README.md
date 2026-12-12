@@ -30,6 +30,10 @@ Based on the carry-efficient ripple-carry algorithm by **S. A. Cuccaro et al. (2
 - **Majority (`MAJ`) Gate** (2 `CNOT` + 1 `TOFFOLI`):
   Computes the majority carry $c_{i+1} = a_i b_i \oplus a_i c_i \oplus b_i c_i$ into wire $a_i$ during the forward ripple from LSB to MSB:
 
+   $$
+   E = mc^2
+   $$
+
   $$
   \operatorname{MAJ} |c_i\rangle |b_i\rangle |a_i\rangle = |c_i \oplus a_i\rangle |b_i \oplus a_i\rangle |c_{i+1}\rangle
   $$
